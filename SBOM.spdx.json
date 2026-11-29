@@ -1,0 +1,3925 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "NestComm-CISA-SBOM",
+  "documentNamespace": "https://cybernest.labs/spdx/NestComm/9f8f6c2c-c034-5815-88f9-1ce13d558ef1",
+  "creationInfo": {
+    "created": "2026-10-31T02:21:09Z",
+    "creators": [
+      "Organization: CyberNest Holdings LLC (CyberNest Labs Department)",
+      "Person: William Ray Moore (President and Chief Architect)",
+      "Person: James Dwayne Jarrell (Chief Executive Officer)",
+      "Tool: NestSBOM-RPGS-1.0.0"
+    ],
+    "licenseListVersion": "3.22"
+  },
+  "packages": [
+    {
+      "name": "NestComm",
+      "SPDXID": "SPDXRef-RootApplication",
+      "versionInfo": "1.0.0",
+      "supplier": "Organization: CyberNest Holdings LLC (CyberNest Labs Department)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LicenseRef-CyberNest-Proprietary",
+      "licenseDeclared": "LicenseRef-CyberNest-Proprietary",
+      "copyrightText": "Copyright (c) 2026 CyberNest Holdings LLC. All Rights Reserved.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/cybernest/NestComm@1.0.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:cybernest:NestComm:1.0.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "nestcomm-daemon",
+      "SPDXID": "SPDXRef-Package-0001",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: CyberNest Holdings LLC (CyberNest Labs Department)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4c651929fcfc1dd3d1c267aabe0ca1648a170d6c840ddcb7de582a5c59d07cab"
+        }
+      ],
+      "licenseConcluded": "LicenseRef-CyberNest-Proprietary",
+      "licenseDeclared": "LicenseRef-CyberNest-Proprietary",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/nestcomm-daemon@0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:cybernest:nestcomm-daemon:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "ctrlc",
+      "SPDXID": "SPDXRef-Package-0002",
+      "versionInfo": "3.5.2",
+      "supplier": "Organization: Crates.io / Rust Ecosystem",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4c651929fcfc1dd3d1c267aabe0ca1648a170d6c840ddcb7de582a5c59d07cab"
+        }
+      ],
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:cargo/ctrlc@3.5.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:rust-lang:ctrlc:3.5.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "nestcomm",
+      "SPDXID": "SPDXRef-Package-0003",
+      "versionInfo": "1.0.0",
+      "supplier": "Organization: CyberNest Holdings LLC (CyberNest Labs Department)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "LicenseRef-CyberNest-Proprietary",
+      "licenseDeclared": "LicenseRef-CyberNest-Proprietary",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/nestcomm@1.0.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:cybernest:nestcomm:1.0.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "filippo.io/bigmod",
+      "SPDXID": "SPDXRef-Package-0004",
+      "versionInfo": "0.1.1-0.20260103110540-f8a47775ebe5",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/filippo.io/bigmod@v0.1.1-0.20260103110540-f8a47775ebe5"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:filippo.io_bigmod:0.1.1-0.20260103110540-f8a47775ebe5:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "filippo.io/keygen",
+      "SPDXID": "SPDXRef-Package-0005",
+      "versionInfo": "0.0.0-20260114151900-8e2790ea4c5b",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/filippo.io/keygen@v0.0.0-20260114151900-8e2790ea4c5b"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:filippo.io_keygen:0.0.0-20260114151900-8e2790ea4c5b:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/benbjohnson/clock",
+      "SPDXID": "SPDXRef-Package-0006",
+      "versionInfo": "1.3.5",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/benbjohnson/clock@v1.3.5"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_benbjohnson_clock:1.3.5:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/beorn7/perks",
+      "SPDXID": "SPDXRef-Package-0007",
+      "versionInfo": "1.0.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/beorn7/perks@v1.0.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_beorn7_perks:1.0.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/cespare/xxhash/v2",
+      "SPDXID": "SPDXRef-Package-0008",
+      "versionInfo": "2.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_cespare_xxhash_v2:2.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/danieljoos/wincred",
+      "SPDXID": "SPDXRef-Package-0009",
+      "versionInfo": "1.2.3",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/danieljoos/wincred@v1.2.3"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_danieljoos_wincred:1.2.3:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/davidlazar/go-crypto",
+      "SPDXID": "SPDXRef-Package-0010",
+      "versionInfo": "0.0.0-20200604182044-b73af7476f6c",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/davidlazar/go-crypto@v0.0.0-20200604182044-b73af7476f6c"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_davidlazar_go-crypto:0.0.0-20200604182044-b73af7476f6c:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/decred/dcrd/dcrec/secp256k1/v4",
+      "SPDXID": "SPDXRef-Package-0011",
+      "versionInfo": "4.4.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_decred_dcrd_dcrec_secp256k1_v4:4.4.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/dunglas/httpsfv",
+      "SPDXID": "SPDXRef-Package-0012",
+      "versionInfo": "1.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/dunglas/httpsfv@v1.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_dunglas_httpsfv:1.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/filecoin-project/go-clock",
+      "SPDXID": "SPDXRef-Package-0013",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/filecoin-project/go-clock@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_filecoin-project_go-clock:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/flynn/noise",
+      "SPDXID": "SPDXRef-Package-0014",
+      "versionInfo": "1.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/flynn/noise@v1.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_flynn_noise:1.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-logr/logr",
+      "SPDXID": "SPDXRef-Package-0015",
+      "versionInfo": "1.4.3",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/go-logr/logr@v1.4.3"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_go-logr_logr:1.4.3:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-logr/stdr",
+      "SPDXID": "SPDXRef-Package-0016",
+      "versionInfo": "1.2.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/go-logr/stdr@v1.2.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_go-logr_stdr:1.2.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/godbus/dbus/v5",
+      "SPDXID": "SPDXRef-Package-0017",
+      "versionInfo": "5.2.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/godbus/dbus/v5@v5.2.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_godbus_dbus_v5:5.2.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/google/gopacket",
+      "SPDXID": "SPDXRef-Package-0018",
+      "versionInfo": "1.1.19",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/google/gopacket@v1.1.19"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_google_gopacket:1.1.19:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/google/uuid",
+      "SPDXID": "SPDXRef-Package-0019",
+      "versionInfo": "1.6.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/google/uuid@v1.6.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_google_uuid:1.6.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gorilla/websocket",
+      "SPDXID": "SPDXRef-Package-0020",
+      "versionInfo": "1.5.3",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/gorilla/websocket@v1.5.3"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_gorilla_websocket:1.5.3:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/hashicorp/golang-lru",
+      "SPDXID": "SPDXRef-Package-0021",
+      "versionInfo": "1.0.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/hashicorp/golang-lru@v1.0.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_hashicorp_golang-lru:1.0.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/huin/goupnp",
+      "SPDXID": "SPDXRef-Package-0022",
+      "versionInfo": "1.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/huin/goupnp@v1.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_huin_goupnp:1.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ipfs/boxo",
+      "SPDXID": "SPDXRef-Package-0023",
+      "versionInfo": "0.39.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/ipfs/boxo@v0.39.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_ipfs_boxo:0.39.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ipfs/go-cid",
+      "SPDXID": "SPDXRef-Package-0024",
+      "versionInfo": "0.6.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/ipfs/go-cid@v0.6.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_ipfs_go-cid:0.6.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ipfs/go-datastore",
+      "SPDXID": "SPDXRef-Package-0025",
+      "versionInfo": "0.9.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/ipfs/go-datastore@v0.9.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_ipfs_go-datastore:0.9.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ipfs/go-log/v2",
+      "SPDXID": "SPDXRef-Package-0026",
+      "versionInfo": "2.9.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/ipfs/go-log/v2@v2.9.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_ipfs_go-log_v2:2.9.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ipld/go-ipld-prime",
+      "SPDXID": "SPDXRef-Package-0027",
+      "versionInfo": "0.23.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/ipld/go-ipld-prime@v0.23.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_ipld_go-ipld-prime:0.23.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/jackpal/go-nat-pmp",
+      "SPDXID": "SPDXRef-Package-0028",
+      "versionInfo": "1.0.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/jackpal/go-nat-pmp@v1.0.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_jackpal_go-nat-pmp:1.0.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/jbenet/go-temp-err-catcher",
+      "SPDXID": "SPDXRef-Package-0029",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/jbenet/go-temp-err-catcher@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_jbenet_go-temp-err-catcher:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/klauspost/cpuid/v2",
+      "SPDXID": "SPDXRef-Package-0030",
+      "versionInfo": "2.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_klauspost_cpuid_v2:2.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/koron/go-ssdp",
+      "SPDXID": "SPDXRef-Package-0031",
+      "versionInfo": "0.0.6",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/koron/go-ssdp@v0.0.6"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_koron_go-ssdp:0.0.6:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-buffer-pool",
+      "SPDXID": "SPDXRef-Package-0032",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-buffer-pool@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-buffer-pool:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-cidranger",
+      "SPDXID": "SPDXRef-Package-0033",
+      "versionInfo": "1.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-cidranger@v1.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-cidranger:1.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-flow-metrics",
+      "SPDXID": "SPDXRef-Package-0034",
+      "versionInfo": "0.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-flow-metrics@v0.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-flow-metrics:0.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-libp2p",
+      "SPDXID": "SPDXRef-Package-0035",
+      "versionInfo": "0.48.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-libp2p@v0.48.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p:0.48.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-libp2p-asn-util",
+      "SPDXID": "SPDXRef-Package-0036",
+      "versionInfo": "0.4.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-libp2p-asn-util@v0.4.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-asn-util:0.4.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-libp2p-kad-dht",
+      "SPDXID": "SPDXRef-Package-0037",
+      "versionInfo": "0.41.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-libp2p-kad-dht@v0.41.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-kad-dht:0.41.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-libp2p-kbucket",
+      "SPDXID": "SPDXRef-Package-0038",
+      "versionInfo": "0.8.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-libp2p-kbucket@v0.8.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-kbucket:0.8.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-libp2p-record",
+      "SPDXID": "SPDXRef-Package-0039",
+      "versionInfo": "0.3.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-libp2p-record@v0.3.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-record:0.3.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-libp2p-routing-helpers",
+      "SPDXID": "SPDXRef-Package-0040",
+      "versionInfo": "0.7.5",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-libp2p-routing-helpers@v0.7.5"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-routing-helpers:0.7.5:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-msgio",
+      "SPDXID": "SPDXRef-Package-0041",
+      "versionInfo": "0.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-msgio@v0.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-msgio:0.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-netroute",
+      "SPDXID": "SPDXRef-Package-0042",
+      "versionInfo": "0.4.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-netroute@v0.4.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-netroute:0.4.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-reuseport",
+      "SPDXID": "SPDXRef-Package-0043",
+      "versionInfo": "0.4.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-reuseport@v0.4.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-reuseport:0.4.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/libp2p/go-yamux/v5",
+      "SPDXID": "SPDXRef-Package-0044",
+      "versionInfo": "5.0.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/libp2p/go-yamux/v5@v5.0.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_libp2p_go-yamux_v5:5.0.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/marten-seemann/tcp",
+      "SPDXID": "SPDXRef-Package-0045",
+      "versionInfo": "0.0.0-20210406111302-dfbc87cc63fd",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/marten-seemann/tcp@v0.0.0-20210406111302-dfbc87cc63fd"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_marten-seemann_tcp:0.0.0-20210406111302-dfbc87cc63fd:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-isatty",
+      "SPDXID": "SPDXRef-Package-0046",
+      "versionInfo": "0.0.22",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mattn/go-isatty@v0.0.22"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_mattn_go-isatty:0.0.22:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mikioh/tcpinfo",
+      "SPDXID": "SPDXRef-Package-0047",
+      "versionInfo": "0.0.0-20190314235526-30a79bb1804b",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mikioh/tcpinfo@v0.0.0-20190314235526-30a79bb1804b"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_mikioh_tcpinfo:0.0.0-20190314235526-30a79bb1804b:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mikioh/tcpopt",
+      "SPDXID": "SPDXRef-Package-0048",
+      "versionInfo": "0.0.0-20190314235656-172688c1accc",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mikioh/tcpopt@v0.0.0-20190314235656-172688c1accc"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_mikioh_tcpopt:0.0.0-20190314235656-172688c1accc:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/minio/sha256-simd",
+      "SPDXID": "SPDXRef-Package-0049",
+      "versionInfo": "1.0.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/minio/sha256-simd@v1.0.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_minio_sha256-simd:1.0.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mr-tron/base58",
+      "SPDXID": "SPDXRef-Package-0050",
+      "versionInfo": "1.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mr-tron/base58@v1.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_mr-tron_base58:1.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-base32",
+      "SPDXID": "SPDXRef-Package-0051",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-base32@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-base32:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-base36",
+      "SPDXID": "SPDXRef-Package-0052",
+      "versionInfo": "0.2.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-base36@v0.2.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-base36:0.2.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multiaddr",
+      "SPDXID": "SPDXRef-Package-0053",
+      "versionInfo": "0.16.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multiaddr@v0.16.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multiaddr:0.16.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multiaddr-dns",
+      "SPDXID": "SPDXRef-Package-0054",
+      "versionInfo": "0.5.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multiaddr-dns@v0.5.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multiaddr-dns:0.5.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multiaddr-fmt",
+      "SPDXID": "SPDXRef-Package-0055",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multiaddr-fmt@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multiaddr-fmt:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multibase",
+      "SPDXID": "SPDXRef-Package-0056",
+      "versionInfo": "0.3.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multibase@v0.3.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multibase:0.3.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multicodec",
+      "SPDXID": "SPDXRef-Package-0057",
+      "versionInfo": "0.10.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multicodec@v0.10.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multicodec:0.10.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multihash",
+      "SPDXID": "SPDXRef-Package-0058",
+      "versionInfo": "0.2.3",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multihash@v0.2.3"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multihash:0.2.3:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-multistream",
+      "SPDXID": "SPDXRef-Package-0059",
+      "versionInfo": "0.6.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-multistream@v0.6.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-multistream:0.6.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/multiformats/go-varint",
+      "SPDXID": "SPDXRef-Package-0060",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/multiformats/go-varint@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_multiformats_go-varint:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/munnerz/goautoneg",
+      "SPDXID": "SPDXRef-Package-0061",
+      "versionInfo": "0.0.0-20191010083416-a7dc8b61c822",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_munnerz_goautoneg:0.0.0-20191010083416-a7dc8b61c822:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pbnjay/memory",
+      "SPDXID": "SPDXRef-Package-0062",
+      "versionInfo": "0.0.0-20210728143218-7b4eea64cf58",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pbnjay/memory@v0.0.0-20210728143218-7b4eea64cf58"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pbnjay_memory:0.0.0-20210728143218-7b4eea64cf58:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/datachannel",
+      "SPDXID": "SPDXRef-Package-0063",
+      "versionInfo": "1.5.10",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/datachannel@v1.5.10"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_datachannel:1.5.10:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/dtls/v3",
+      "SPDXID": "SPDXRef-Package-0064",
+      "versionInfo": "3.1.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/dtls/v3@v3.1.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_dtls_v3:3.1.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/ice/v4",
+      "SPDXID": "SPDXRef-Package-0065",
+      "versionInfo": "4.0.10",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/ice/v4@v4.0.10"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_ice_v4:4.0.10:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/interceptor",
+      "SPDXID": "SPDXRef-Package-0066",
+      "versionInfo": "0.1.40",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/interceptor@v0.1.40"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_interceptor:0.1.40:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/logging",
+      "SPDXID": "SPDXRef-Package-0067",
+      "versionInfo": "0.2.4",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/logging@v0.2.4"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_logging:0.2.4:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/mdns/v2",
+      "SPDXID": "SPDXRef-Package-0068",
+      "versionInfo": "2.0.7",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/mdns/v2@v2.0.7"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_mdns_v2:2.0.7:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/randutil",
+      "SPDXID": "SPDXRef-Package-0069",
+      "versionInfo": "0.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/randutil@v0.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_randutil:0.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/rtcp",
+      "SPDXID": "SPDXRef-Package-0070",
+      "versionInfo": "1.2.16",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/rtcp@v1.2.16"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_rtcp:1.2.16:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/rtp",
+      "SPDXID": "SPDXRef-Package-0071",
+      "versionInfo": "1.8.19",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/rtp@v1.8.19"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_rtp:1.8.19:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/sctp",
+      "SPDXID": "SPDXRef-Package-0072",
+      "versionInfo": "1.8.39",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/sctp@v1.8.39"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_sctp:1.8.39:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/sdp/v3",
+      "SPDXID": "SPDXRef-Package-0073",
+      "versionInfo": "3.0.18",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/sdp/v3@v3.0.18"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_sdp_v3:3.0.18:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/srtp/v3",
+      "SPDXID": "SPDXRef-Package-0074",
+      "versionInfo": "3.0.6",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/srtp/v3@v3.0.6"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_srtp_v3:3.0.6:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/stun/v3",
+      "SPDXID": "SPDXRef-Package-0075",
+      "versionInfo": "3.1.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/stun/v3@v3.1.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_stun_v3:3.1.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/transport/v3",
+      "SPDXID": "SPDXRef-Package-0076",
+      "versionInfo": "3.0.7",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/transport/v3@v3.0.7"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_transport_v3:3.0.7:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/transport/v4",
+      "SPDXID": "SPDXRef-Package-0077",
+      "versionInfo": "4.0.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/transport/v4@v4.0.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_transport_v4:4.0.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/turn/v4",
+      "SPDXID": "SPDXRef-Package-0078",
+      "versionInfo": "4.0.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/turn/v4@v4.0.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_turn_v4:4.0.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pion/webrtc/v4",
+      "SPDXID": "SPDXRef-Package-0079",
+      "versionInfo": "4.1.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pion/webrtc/v4@v4.1.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_pion_webrtc_v4:4.1.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/polydawn/refmt",
+      "SPDXID": "SPDXRef-Package-0080",
+      "versionInfo": "0.89.1-0.20231129105047-37766d95467a",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/polydawn/refmt@v0.89.1-0.20231129105047-37766d95467a"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_polydawn_refmt:0.89.1-0.20231129105047-37766d95467a:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/client_golang",
+      "SPDXID": "SPDXRef-Package-0081",
+      "versionInfo": "1.23.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/client_golang@v1.23.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_prometheus_client_golang:1.23.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/client_model",
+      "SPDXID": "SPDXRef-Package-0082",
+      "versionInfo": "0.6.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/client_model@v0.6.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_prometheus_client_model:0.6.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/common",
+      "SPDXID": "SPDXRef-Package-0083",
+      "versionInfo": "0.67.5",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/common@v0.67.5"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_prometheus_common:0.67.5:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/procfs",
+      "SPDXID": "SPDXRef-Package-0084",
+      "versionInfo": "0.20.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/procfs@v0.20.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_prometheus_procfs:0.20.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/quic-go/qpack",
+      "SPDXID": "SPDXRef-Package-0085",
+      "versionInfo": "0.6.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/quic-go/qpack@v0.6.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_quic-go_qpack:0.6.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/quic-go/quic-go",
+      "SPDXID": "SPDXRef-Package-0086",
+      "versionInfo": "0.59.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/quic-go/quic-go@v0.59.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_quic-go_quic-go:0.59.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/quic-go/webtransport-go",
+      "SPDXID": "SPDXRef-Package-0087",
+      "versionInfo": "0.10.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/quic-go/webtransport-go@v0.10.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_quic-go_webtransport-go:0.10.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/spaolacci/murmur3",
+      "SPDXID": "SPDXRef-Package-0088",
+      "versionInfo": "1.1.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/spaolacci/murmur3@v1.1.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_spaolacci_murmur3:1.1.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/whyrusleeping/go-keyspace",
+      "SPDXID": "SPDXRef-Package-0089",
+      "versionInfo": "0.0.0-20160322163242-5b898ac5add1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/whyrusleeping/go-keyspace@v0.0.0-20160322163242-5b898ac5add1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_whyrusleeping_go-keyspace:0.0.0-20160322163242-5b898ac5add1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/wlynxg/anet",
+      "SPDXID": "SPDXRef-Package-0090",
+      "versionInfo": "0.0.5",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/wlynxg/anet@v0.0.5"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_wlynxg_anet:0.0.5:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "github.com/zalando/go-keyring",
+      "SPDXID": "SPDXRef-Package-0091",
+      "versionInfo": "0.2.8",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/zalando/go-keyring@v0.2.8"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:github.com_zalando_go-keyring:0.2.8:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/auto/sdk",
+      "SPDXID": "SPDXRef-Package-0092",
+      "versionInfo": "1.2.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/auto/sdk@v1.2.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.opentelemetry.io_auto_sdk:1.2.1:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel",
+      "SPDXID": "SPDXRef-Package-0093",
+      "versionInfo": "1.42.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel@v1.42.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.opentelemetry.io_otel:1.42.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/metric",
+      "SPDXID": "SPDXRef-Package-0094",
+      "versionInfo": "1.42.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/metric@v1.42.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.opentelemetry.io_otel_metric:1.42.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/trace",
+      "SPDXID": "SPDXRef-Package-0095",
+      "versionInfo": "1.42.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/trace@v1.42.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.opentelemetry.io_otel_trace:1.42.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.uber.org/dig",
+      "SPDXID": "SPDXRef-Package-0096",
+      "versionInfo": "1.19.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/dig@v1.19.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.uber.org_dig:1.19.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.uber.org/fx",
+      "SPDXID": "SPDXRef-Package-0097",
+      "versionInfo": "1.24.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/fx@v1.24.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.uber.org_fx:1.24.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.uber.org/mock",
+      "SPDXID": "SPDXRef-Package-0098",
+      "versionInfo": "0.5.2",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/mock@v0.5.2"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.uber.org_mock:0.5.2:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.uber.org/multierr",
+      "SPDXID": "SPDXRef-Package-0099",
+      "versionInfo": "1.11.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/multierr@v1.11.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.uber.org_multierr:1.11.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.uber.org/zap",
+      "SPDXID": "SPDXRef-Package-0100",
+      "versionInfo": "1.28.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/zap@v1.28.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.uber.org_zap:1.28.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "go.yaml.in/yaml/v2",
+      "SPDXID": "SPDXRef-Package-0101",
+      "versionInfo": "2.4.4",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.yaml.in/yaml/v2@v2.4.4"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go.yaml.in_yaml_v2:2.4.4:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/crypto",
+      "SPDXID": "SPDXRef-Package-0102",
+      "versionInfo": "0.50.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/crypto@v0.50.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_crypto:0.50.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/exp",
+      "SPDXID": "SPDXRef-Package-0103",
+      "versionInfo": "0.0.0-20260410095643-746e56fc9e2f",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/exp@v0.0.0-20260410095643-746e56fc9e2f"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_exp:0.0.0-20260410095643-746e56fc9e2f:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/mod",
+      "SPDXID": "SPDXRef-Package-0104",
+      "versionInfo": "0.35.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/mod@v0.35.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_mod:0.35.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/net",
+      "SPDXID": "SPDXRef-Package-0105",
+      "versionInfo": "0.53.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/net@v0.53.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_net:0.53.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/sync",
+      "SPDXID": "SPDXRef-Package-0106",
+      "versionInfo": "0.20.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/sync@v0.20.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_sync:0.20.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/sys",
+      "SPDXID": "SPDXRef-Package-0107",
+      "versionInfo": "0.43.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/sys@v0.43.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_sys:0.43.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/telemetry",
+      "SPDXID": "SPDXRef-Package-0108",
+      "versionInfo": "0.0.0-20260409153401-be6f6cb8b1fa",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/telemetry@v0.0.0-20260409153401-be6f6cb8b1fa"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_telemetry:0.0.0-20260409153401-be6f6cb8b1fa:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/text",
+      "SPDXID": "SPDXRef-Package-0109",
+      "versionInfo": "0.36.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/text@v0.36.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_text:0.36.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/time",
+      "SPDXID": "SPDXRef-Package-0110",
+      "versionInfo": "0.12.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/time@v0.12.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_time:0.12.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/tools",
+      "SPDXID": "SPDXRef-Package-0111",
+      "versionInfo": "0.44.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/tools@v0.44.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:golang.org_x_tools:0.44.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "gonum.org/v1/gonum",
+      "SPDXID": "SPDXRef-Package-0112",
+      "versionInfo": "0.17.0",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/gonum.org/v1/gonum@v0.17.0"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:gonum.org_v1_gonum:0.17.0:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "google.golang.org/protobuf",
+      "SPDXID": "SPDXRef-Package-0113",
+      "versionInfo": "1.36.11",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/google.golang.org/protobuf@v1.36.11"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:google.golang.org_protobuf:1.36.11:*:*:*:*:*:*:*"
+        }
+      ]
+    },
+    {
+      "name": "lukechampine.com/blake3",
+      "SPDXID": "SPDXRef-Package-0114",
+      "versionInfo": "1.4.1",
+      "supplier": "Organization: Go Module Mirror / Upstream Author",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenseConcluded": "BSD-3-Clause OR MIT",
+      "licenseDeclared": "BSD-3-Clause OR MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/lukechampine.com/blake3@v1.4.1"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:lukechampine.com_blake3:1.4.1:*:*:*:*:*:*:*"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-RootApplication"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0001"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0002"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0003"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0004"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0005"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0006"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0007"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0008"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0009"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0010"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0011"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0012"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0013"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0014"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0015"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0016"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0017"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0018"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0019"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0020"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0021"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0022"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0023"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0024"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0025"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0026"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0027"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0028"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0029"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0030"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0031"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0032"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0033"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0034"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0035"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0036"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0037"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0038"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0039"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0040"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0041"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0042"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0043"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0044"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0045"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0046"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0047"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0048"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0049"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0050"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0051"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0052"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0053"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0054"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0055"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0056"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0057"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0058"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0059"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0060"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0061"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0062"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0063"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0064"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0065"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0066"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0067"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0068"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0069"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0070"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0071"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0072"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0073"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0074"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0075"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0076"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0077"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0078"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0079"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0080"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0081"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0082"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0083"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0084"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0085"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0086"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0087"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0088"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0089"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0090"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0091"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0092"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0093"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0094"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0095"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0096"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0097"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0098"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0099"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0100"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0101"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0102"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0103"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0104"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0105"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0106"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0107"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0108"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0109"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0110"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0111"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0112"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0113"
+    },
+    {
+      "spdxElementId": "SPDXRef-RootApplication",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0114"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NestComm // SYS.01 NOCTURNAL SYNTH-LEDGER</title>
+    <link rel="stylesheet" href="/static/synth-ledger.css">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://unpkg.com/htmx.org@1.9.6"></script>
+</head>
+<body>
+    <div id="app" class="frame-shell">
+        <!-- Top Telemetry Ticker -->
+        <header class="status-bar">
+            <div>
+                <span class="badge-cv">CV-01</span>
+                <span>NESTCOMM // CH_00 P2P_SYNTH_LEDGER</span>
+            </div>
+            <div>
+                <span class="val-pos">[SETTLED]</span>
+                <span class="val-pos">[LOCKED]</span>
+                <span class="val-pos">[SYNC_OK]</span>
+                <span class="val-muted">AES-256-GCM // ED25519 // FIPS-140-3</span>
+            </div>
+        </header>
+
+        <!-- Vocaloid Bank Navigation -->
+        <nav class="nav-bank">
+            <a href="/api/network-sense" target="_blank" class="btn-bank">BANK_01 // IEEE_802_SENSE</a>
+            <a href="/api/compliance/cmmc" target="_blank" class="btn-bank">BANK_02 // CMMC_L2_AUDIT</a>
+            <a href="/api/compliance/stig" target="_blank" class="btn-bank">BANK_03 // DISA_STIG_EXPORT</a>
+            <a href="/api/export/stix" target="_blank" class="btn-bank">BANK_04 // STIX_2.1</a>
+            <a href="/api/export/taxii" target="_blank" class="btn-bank">BANK_05 // TAXII_2.1</a>
+            <a href="/api/sbom" target="_blank" class="btn-bank">BANK_06 // CYCLONEDX_SBOM</a>
+        </nav>
+
+        <div class="grid-workspace">
+            <!-- Sidebar -->
+            <aside class="sidebar panel">
+                <div class="sidebar-header panel-header">
+                    <h2>NestComm // CV-01</h2>
+                    <span class="val-pos">[LOCKED]</span>
+                </div>
+
+                <div class="local-id-box">
+                    <div class="text-secondary" style="font-size: 11px; word-break: break-all; flex: 1;" title="Full Peer ID: {{.ID}}">LOCAL_ID: <span class="emphasis" id="local-peer-id" data-full-id="{{.ID}}" onclick="copyLocalID(document.querySelector('.btn-copy'))" style="cursor: pointer;" title="Click to copy full ID">{{.FormattedID}}</span></div>
+                    <button type="button" class="btn-copy" onclick="copyLocalID(this)" title="Copy full Peer ID to clipboard">COPY</button>
+                </div>
+
+                <!-- Synth Step-Meters -->
+                <div class="param-block">
+                    <div class="param-meta">
+                        <span>ENCLAVE_ENTROPY</span>
+                        <span class="val-pos">100% [LOCKED]</span>
+                    </div>
+                    <div class="step-meter">||||||||||||||||||||</div>
+                </div>
+                <div class="param-block">
+                    <div class="param-meta">
+                        <span>DEADMAN_TIMER_120S</span>
+                        <span class="val-pos">80% [SYNC_OK]</span>
+                    </div>
+                    <div class="step-meter">||||||||||||||||....</div>
+                </div>
+
+                <div class="sidebar-content" style="border-bottom: 1px solid var(--border-muted); padding-bottom: 12px;">
+                    <div class="panel-header">
+                        <span>CH_01 // ADD_PEER</span>
+                        <span class="val-muted">[AUTH_GATE]</span>
+                    </div>
+                    <form hx-post="/api/peers/add" hx-target="#add-peer-result" hx-on::after-request="this.reset()" style="display: flex; flex-direction: column; gap: 8px;">
+                        <input type="hidden" name="token" value="{{.Token}}">
+                        <input type="text" name="peer_id" placeholder="Enter remote Node ID..." required autocomplete="off">
+                        <button type="submit" class="btn-bank">AUTHORIZE</button>
+                        <div id="add-peer-result"></div>
+                    </form>
+                </div>
+
+                <div class="sidebar-content">
+                    <div class="panel-header">
+                        <span>CH_02 // ACTIVE_PEERS</span>
+                        <span class="htmx-indicator">[SYNC_WAIT]</span>
+                    </div>
+                    <ul class="contact-list" id="contact-list" hx-get="/api/peers?token={{.Token}}" hx-trigger="every 5s, refreshPeers from:body">
+                        <!-- Dynamic peer list -->
+                        <li class="contact-item"><span class="text-secondary" style="font-size: 11px;">[LOADING...]</span></li>
+                    </ul>
+                </div>
+
+                <div class="author-signature">
+                    Authored by Auxk0rd // [SETTLED]
+                </div>
+            </aside>
+
+            <!-- Main Chat Area -->
+            <main class="main-chat panel">
+                <header class="chat-header panel-header">
+                    <span>CH_03 // ENCRYPTED_SESSION_LEDGER</span>
+                    <span class="val-pos">[SYNC_OK]</span>
+                </header>
+
+                <div class="chat-history" id="chat-history" hx-get="/api/messages?token={{.Token}}" hx-trigger="every 2s, refreshMessages from:body">
+                    <!-- Dynamic messages -->
+                </div>
+
+                <form class="chat-input" hx-post="/api/send" hx-swap="none" hx-on::after-request="this.reset()">
+                    <input type="hidden" name="token" value="{{.Token}}">
+                    <input type="text" name="message" placeholder="Enter encrypted message..." required autocomplete="off">
+                    <button type="submit" class="btn-bank">SEND</button>
+                </form>
+            </main>
+        </div>
+    </div>
+    <script>
+        function triggerCopyFeedback(btn, text) {
+            if (!btn) return;
+            const origText = btn.getAttribute('data-orig-text') || btn.innerText;
+            if (!btn.getAttribute('data-orig-text')) {
+                btn.setAttribute('data-orig-text', origText);
+            }
+            btn.innerText = text || 'COPIED!';
+            btn.classList.add('copied');
+            setTimeout(() => {
+                btn.innerText = btn.getAttribute('data-orig-text') || 'COPY';
+                btn.classList.remove('copied');
+            }, 2000);
+        }
+
+        function copyLocalID(btn) {
+            const idSpan = document.getElementById('local-peer-id');
+            if (!idSpan) return;
+            const fullId = idSpan.getAttribute('data-full-id') || idSpan.innerText.trim();
+            if (!fullId) return;
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(fullId).then(() => {
+                    triggerCopyFeedback(btn, 'COPIED!');
+                }).catch(() => {
+                    fallbackCopy(fullId, btn);
+                });
+            } else {
+                fallbackCopy(fullId, btn);
+            }
+        }
+
+        function fallbackCopy(text, btn) {
+            const textArea = document.createElement('textarea');
+            textArea.value = text;
+            textArea.style.position = 'fixed';
+            textArea.style.top = '0';
+            textArea.style.left = '0';
+            textArea.style.width = '2em';
+            textArea.style.height = '2em';
+            textArea.style.padding = '0';
+            textArea.style.border = 'none';
+            textArea.style.outline = 'none';
+            textArea.style.boxShadow = 'none';
+            textArea.style.background = 'transparent';
+            textArea.setAttribute('readonly', '');
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+            textArea.setSelectionRange(0, 99999);
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    triggerCopyFeedback(btn, 'COPIED!');
+                } else {
+                    prompt("Copy your Node ID:", text);
+                }
+            } catch (err) {
+                prompt("Copy your Node ID:", text);
+            }
+            document.body.removeChild(textArea);
+        }
+    </script>
+</body>
+</html>

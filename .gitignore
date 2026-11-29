@@ -1,0 +1,45 @@
+# Compiled Rust artifacts
+/daemon/target/
+/**/*.rs.bk
+
+# Compiled Go artifacts
+/backend/main
+/backend/nestcomm*
+/backend/*.exe
+/backend/*.test
+/backend/*.prof
+
+# Python / Virtual Environment configs & caches
+venv/
+.venv/
+env/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Storage, logs & temporary files
+/.tmp/
+/tmp/
+.tmp/
+/.storage/
+/backend/.storage/
+/backend/.tmp*/
+/logs/
+/daemon/logs/
+/scripts/logs/
+*.log
+bin/
+exports/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

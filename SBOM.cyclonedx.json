@@ -1,0 +1,4643 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9f8f6c2c-c034-5815-88f9-1ce13d558ef1",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-10-31T02:21:09Z",
+    "tools": [
+      {
+        "vendor": "CyberNest Holdings LLC",
+        "name": "NestSBOM RPGS Engine (sbom_scanner + repo_ingestor)",
+        "version": "1.0.0"
+      }
+    ],
+    "authors": [
+      {
+        "name": "William Ray Moore (Auxk0rd) - President and Chief Architect"
+      },
+      {
+        "name": "James Dwayne Jarrell (JD) - Chief Executive Officer"
+      }
+    ],
+    "supplier": {
+      "name": "CyberNest Holdings LLC (Internal Department: CyberNest Labs)",
+      "url": [
+        "https://cybernest.labs"
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/cybernest/NestComm@1.0.0",
+      "name": "NestComm",
+      "version": "1.0.0",
+      "purl": "pkg:generic/cybernest/NestComm@1.0.0",
+      "cpe": "cpe:2.3:a:cybernest:NestComm:1.0.0:*:*:*:*:*:*:*"
+    },
+    "properties": [
+      {
+        "name": "cisa:sbom_compliance",
+        "value": "EO-14028-CISA-2026-MINIMUM-ELEMENTS"
+      },
+      {
+        "name": "cybernest:legal_entity",
+        "value": "CyberNest Holdings LLC (Pennsylvania Manager-Managed Operating LLC)"
+      },
+      {
+        "name": "cybernest:internal_department",
+        "value": "CyberNest Labs (Internal Department - Not a separate legal entity)"
+      },
+      {
+        "name": "cybernest:sam_gov_uei_status",
+        "value": "NOT_YET_ASSIGNED (Pre-Registration)"
+      },
+      {
+        "name": "cybernest:zero_external_runtime_dependency_guarantee",
+        "value": "true"
+      },
+      {
+        "name": "cybernest:fips_140_3_compilation",
+        "value": "GOFIPS=1 / AWS-LC-FIPS"
+      },
+      {
+        "name": "cybernest:cmmc_posture",
+        "value": "Level 1 (FAR 52.204-21) & Level 2 (NIST SP 800-171)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "pkg:cargo/nestcomm-daemon@0.1.0",
+      "supplier": {
+        "name": "CyberNest Holdings LLC (CyberNest Labs Department)"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "nestcomm-daemon",
+      "version": "0.1.0",
+      "purl": "pkg:cargo/nestcomm-daemon@0.1.0",
+      "cpe": "cpe:2.3:a:cybernest:nestcomm-daemon:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4c651929fcfc1dd3d1c267aabe0ca1648a170d6c840ddcb7de582a5c59d07cab"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-CyberNest-Proprietary"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "daemon/Cargo.toml"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "cargo-root"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/ctrlc@3.5.2",
+      "supplier": {
+        "name": "Crates.io / Rust Ecosystem"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "ctrlc",
+      "version": "3.5.2",
+      "purl": "pkg:cargo/ctrlc@3.5.2",
+      "cpe": "cpe:2.3:a:rust-lang:ctrlc:3.5.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4c651929fcfc1dd3d1c267aabe0ca1648a170d6c840ddcb7de582a5c59d07cab"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "daemon/Cargo.toml"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "cargo"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "pkg:golang/nestcomm@1.0.0",
+      "supplier": {
+        "name": "CyberNest Holdings LLC (CyberNest Labs Department)"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "nestcomm",
+      "version": "1.0.0",
+      "purl": "pkg:golang/nestcomm@1.0.0",
+      "cpe": "cpe:2.3:a:cybernest:nestcomm:1.0.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-CyberNest-Proprietary"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang-root"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/filippo.io/bigmod@v0.1.1-0.20260103110540-f8a47775ebe5",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "filippo.io/bigmod",
+      "version": "0.1.1-0.20260103110540-f8a47775ebe5",
+      "purl": "pkg:golang/filippo.io/bigmod@v0.1.1-0.20260103110540-f8a47775ebe5",
+      "cpe": "cpe:2.3:a:golang:filippo.io_bigmod:0.1.1-0.20260103110540-f8a47775ebe5:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/filippo.io/keygen@v0.0.0-20260114151900-8e2790ea4c5b",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "filippo.io/keygen",
+      "version": "0.0.0-20260114151900-8e2790ea4c5b",
+      "purl": "pkg:golang/filippo.io/keygen@v0.0.0-20260114151900-8e2790ea4c5b",
+      "cpe": "cpe:2.3:a:golang:filippo.io_keygen:0.0.0-20260114151900-8e2790ea4c5b:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/benbjohnson/clock@v1.3.5",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/benbjohnson/clock",
+      "version": "1.3.5",
+      "purl": "pkg:golang/github.com/benbjohnson/clock@v1.3.5",
+      "cpe": "cpe:2.3:a:golang:github.com_benbjohnson_clock:1.3.5:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/beorn7/perks@v1.0.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/beorn7/perks",
+      "version": "1.0.1",
+      "purl": "pkg:golang/github.com/beorn7/perks@v1.0.1",
+      "cpe": "cpe:2.3:a:golang:github.com_beorn7_perks:1.0.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/cespare/xxhash/v2",
+      "version": "2.3.0",
+      "purl": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_cespare_xxhash_v2:2.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/danieljoos/wincred@v1.2.3",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/danieljoos/wincred",
+      "version": "1.2.3",
+      "purl": "pkg:golang/github.com/danieljoos/wincred@v1.2.3",
+      "cpe": "cpe:2.3:a:golang:github.com_danieljoos_wincred:1.2.3:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/davidlazar/go-crypto@v0.0.0-20200604182044-b73af7476f6c",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/davidlazar/go-crypto",
+      "version": "0.0.0-20200604182044-b73af7476f6c",
+      "purl": "pkg:golang/github.com/davidlazar/go-crypto@v0.0.0-20200604182044-b73af7476f6c",
+      "cpe": "cpe:2.3:a:golang:github.com_davidlazar_go-crypto:0.0.0-20200604182044-b73af7476f6c:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/decred/dcrd/dcrec/secp256k1/v4",
+      "version": "4.4.1",
+      "purl": "pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.1",
+      "cpe": "cpe:2.3:a:golang:github.com_decred_dcrd_dcrec_secp256k1_v4:4.4.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/dunglas/httpsfv@v1.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/dunglas/httpsfv",
+      "version": "1.1.0",
+      "purl": "pkg:golang/github.com/dunglas/httpsfv@v1.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_dunglas_httpsfv:1.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/filecoin-project/go-clock@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/filecoin-project/go-clock",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/filecoin-project/go-clock@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_filecoin-project_go-clock:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/flynn/noise@v1.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/flynn/noise",
+      "version": "1.1.0",
+      "purl": "pkg:golang/github.com/flynn/noise@v1.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_flynn_noise:1.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/go-logr/logr@v1.4.3",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/go-logr/logr",
+      "version": "1.4.3",
+      "purl": "pkg:golang/github.com/go-logr/logr@v1.4.3",
+      "cpe": "cpe:2.3:a:golang:github.com_go-logr_logr:1.4.3:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/go-logr/stdr@v1.2.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/go-logr/stdr",
+      "version": "1.2.2",
+      "purl": "pkg:golang/github.com/go-logr/stdr@v1.2.2",
+      "cpe": "cpe:2.3:a:golang:github.com_go-logr_stdr:1.2.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/godbus/dbus/v5@v5.2.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/godbus/dbus/v5",
+      "version": "5.2.2",
+      "purl": "pkg:golang/github.com/godbus/dbus/v5@v5.2.2",
+      "cpe": "cpe:2.3:a:golang:github.com_godbus_dbus_v5:5.2.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/google/gopacket@v1.1.19",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/google/gopacket",
+      "version": "1.1.19",
+      "purl": "pkg:golang/github.com/google/gopacket@v1.1.19",
+      "cpe": "cpe:2.3:a:golang:github.com_google_gopacket:1.1.19:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/google/uuid@v1.6.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/google/uuid",
+      "version": "1.6.0",
+      "purl": "pkg:golang/github.com/google/uuid@v1.6.0",
+      "cpe": "cpe:2.3:a:golang:github.com_google_uuid:1.6.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/gorilla/websocket@v1.5.3",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/gorilla/websocket",
+      "version": "1.5.3",
+      "purl": "pkg:golang/github.com/gorilla/websocket@v1.5.3",
+      "cpe": "cpe:2.3:a:golang:github.com_gorilla_websocket:1.5.3:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/hashicorp/golang-lru@v1.0.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/hashicorp/golang-lru",
+      "version": "1.0.2",
+      "purl": "pkg:golang/github.com/hashicorp/golang-lru@v1.0.2",
+      "cpe": "cpe:2.3:a:golang:github.com_hashicorp_golang-lru:1.0.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/huin/goupnp@v1.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/huin/goupnp",
+      "version": "1.3.0",
+      "purl": "pkg:golang/github.com/huin/goupnp@v1.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_huin_goupnp:1.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/ipfs/boxo@v0.39.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/ipfs/boxo",
+      "version": "0.39.0",
+      "purl": "pkg:golang/github.com/ipfs/boxo@v0.39.0",
+      "cpe": "cpe:2.3:a:golang:github.com_ipfs_boxo:0.39.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/ipfs/go-cid@v0.6.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/ipfs/go-cid",
+      "version": "0.6.1",
+      "purl": "pkg:golang/github.com/ipfs/go-cid@v0.6.1",
+      "cpe": "cpe:2.3:a:golang:github.com_ipfs_go-cid:0.6.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/ipfs/go-datastore@v0.9.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/ipfs/go-datastore",
+      "version": "0.9.1",
+      "purl": "pkg:golang/github.com/ipfs/go-datastore@v0.9.1",
+      "cpe": "cpe:2.3:a:golang:github.com_ipfs_go-datastore:0.9.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/ipfs/go-log/v2@v2.9.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/ipfs/go-log/v2",
+      "version": "2.9.2",
+      "purl": "pkg:golang/github.com/ipfs/go-log/v2@v2.9.2",
+      "cpe": "cpe:2.3:a:golang:github.com_ipfs_go-log_v2:2.9.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/ipld/go-ipld-prime@v0.23.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/ipld/go-ipld-prime",
+      "version": "0.23.0",
+      "purl": "pkg:golang/github.com/ipld/go-ipld-prime@v0.23.0",
+      "cpe": "cpe:2.3:a:golang:github.com_ipld_go-ipld-prime:0.23.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/jackpal/go-nat-pmp@v1.0.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/jackpal/go-nat-pmp",
+      "version": "1.0.2",
+      "purl": "pkg:golang/github.com/jackpal/go-nat-pmp@v1.0.2",
+      "cpe": "cpe:2.3:a:golang:github.com_jackpal_go-nat-pmp:1.0.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/jbenet/go-temp-err-catcher@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/jbenet/go-temp-err-catcher",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/jbenet/go-temp-err-catcher@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_jbenet_go-temp-err-catcher:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/klauspost/cpuid/v2",
+      "version": "2.3.0",
+      "purl": "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_klauspost_cpuid_v2:2.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/koron/go-ssdp@v0.0.6",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/koron/go-ssdp",
+      "version": "0.0.6",
+      "purl": "pkg:golang/github.com/koron/go-ssdp@v0.0.6",
+      "cpe": "cpe:2.3:a:golang:github.com_koron_go-ssdp:0.0.6:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-buffer-pool@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-buffer-pool",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/libp2p/go-buffer-pool@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-buffer-pool:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-cidranger@v1.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-cidranger",
+      "version": "1.1.0",
+      "purl": "pkg:golang/github.com/libp2p/go-cidranger@v1.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-cidranger:1.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-flow-metrics@v0.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-flow-metrics",
+      "version": "0.3.0",
+      "purl": "pkg:golang/github.com/libp2p/go-flow-metrics@v0.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-flow-metrics:0.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-libp2p@v0.48.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-libp2p",
+      "version": "0.48.0",
+      "purl": "pkg:golang/github.com/libp2p/go-libp2p@v0.48.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p:0.48.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-libp2p-asn-util@v0.4.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-libp2p-asn-util",
+      "version": "0.4.1",
+      "purl": "pkg:golang/github.com/libp2p/go-libp2p-asn-util@v0.4.1",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-asn-util:0.4.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-libp2p-kad-dht@v0.41.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-libp2p-kad-dht",
+      "version": "0.41.0",
+      "purl": "pkg:golang/github.com/libp2p/go-libp2p-kad-dht@v0.41.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-kad-dht:0.41.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-libp2p-kbucket@v0.8.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-libp2p-kbucket",
+      "version": "0.8.0",
+      "purl": "pkg:golang/github.com/libp2p/go-libp2p-kbucket@v0.8.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-kbucket:0.8.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-libp2p-record@v0.3.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-libp2p-record",
+      "version": "0.3.1",
+      "purl": "pkg:golang/github.com/libp2p/go-libp2p-record@v0.3.1",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-record:0.3.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-libp2p-routing-helpers@v0.7.5",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-libp2p-routing-helpers",
+      "version": "0.7.5",
+      "purl": "pkg:golang/github.com/libp2p/go-libp2p-routing-helpers@v0.7.5",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-libp2p-routing-helpers:0.7.5:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-msgio@v0.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-msgio",
+      "version": "0.3.0",
+      "purl": "pkg:golang/github.com/libp2p/go-msgio@v0.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-msgio:0.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-netroute@v0.4.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-netroute",
+      "version": "0.4.0",
+      "purl": "pkg:golang/github.com/libp2p/go-netroute@v0.4.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-netroute:0.4.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-reuseport@v0.4.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-reuseport",
+      "version": "0.4.0",
+      "purl": "pkg:golang/github.com/libp2p/go-reuseport@v0.4.0",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-reuseport:0.4.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/libp2p/go-yamux/v5@v5.0.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/libp2p/go-yamux/v5",
+      "version": "5.0.1",
+      "purl": "pkg:golang/github.com/libp2p/go-yamux/v5@v5.0.1",
+      "cpe": "cpe:2.3:a:golang:github.com_libp2p_go-yamux_v5:5.0.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/marten-seemann/tcp@v0.0.0-20210406111302-dfbc87cc63fd",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/marten-seemann/tcp",
+      "version": "0.0.0-20210406111302-dfbc87cc63fd",
+      "purl": "pkg:golang/github.com/marten-seemann/tcp@v0.0.0-20210406111302-dfbc87cc63fd",
+      "cpe": "cpe:2.3:a:golang:github.com_marten-seemann_tcp:0.0.0-20210406111302-dfbc87cc63fd:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.22",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/mattn/go-isatty",
+      "version": "0.0.22",
+      "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.22",
+      "cpe": "cpe:2.3:a:golang:github.com_mattn_go-isatty:0.0.22:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/mikioh/tcpinfo@v0.0.0-20190314235526-30a79bb1804b",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/mikioh/tcpinfo",
+      "version": "0.0.0-20190314235526-30a79bb1804b",
+      "purl": "pkg:golang/github.com/mikioh/tcpinfo@v0.0.0-20190314235526-30a79bb1804b",
+      "cpe": "cpe:2.3:a:golang:github.com_mikioh_tcpinfo:0.0.0-20190314235526-30a79bb1804b:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/mikioh/tcpopt@v0.0.0-20190314235656-172688c1accc",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/mikioh/tcpopt",
+      "version": "0.0.0-20190314235656-172688c1accc",
+      "purl": "pkg:golang/github.com/mikioh/tcpopt@v0.0.0-20190314235656-172688c1accc",
+      "cpe": "cpe:2.3:a:golang:github.com_mikioh_tcpopt:0.0.0-20190314235656-172688c1accc:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/minio/sha256-simd@v1.0.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/minio/sha256-simd",
+      "version": "1.0.1",
+      "purl": "pkg:golang/github.com/minio/sha256-simd@v1.0.1",
+      "cpe": "cpe:2.3:a:golang:github.com_minio_sha256-simd:1.0.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/mr-tron/base58@v1.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/mr-tron/base58",
+      "version": "1.3.0",
+      "purl": "pkg:golang/github.com/mr-tron/base58@v1.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_mr-tron_base58:1.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-base32@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-base32",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/multiformats/go-base32@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-base32:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-base36@v0.2.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-base36",
+      "version": "0.2.0",
+      "purl": "pkg:golang/github.com/multiformats/go-base36@v0.2.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-base36:0.2.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multiaddr@v0.16.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multiaddr",
+      "version": "0.16.1",
+      "purl": "pkg:golang/github.com/multiformats/go-multiaddr@v0.16.1",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multiaddr:0.16.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multiaddr-dns@v0.5.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multiaddr-dns",
+      "version": "0.5.0",
+      "purl": "pkg:golang/github.com/multiformats/go-multiaddr-dns@v0.5.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multiaddr-dns:0.5.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multiaddr-fmt@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multiaddr-fmt",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/multiformats/go-multiaddr-fmt@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multiaddr-fmt:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multibase@v0.3.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multibase",
+      "version": "0.3.0",
+      "purl": "pkg:golang/github.com/multiformats/go-multibase@v0.3.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multibase:0.3.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multicodec@v0.10.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multicodec",
+      "version": "0.10.0",
+      "purl": "pkg:golang/github.com/multiformats/go-multicodec@v0.10.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multicodec:0.10.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multihash@v0.2.3",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multihash",
+      "version": "0.2.3",
+      "purl": "pkg:golang/github.com/multiformats/go-multihash@v0.2.3",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multihash:0.2.3:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-multistream@v0.6.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-multistream",
+      "version": "0.6.1",
+      "purl": "pkg:golang/github.com/multiformats/go-multistream@v0.6.1",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-multistream:0.6.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/multiformats/go-varint@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/multiformats/go-varint",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/multiformats/go-varint@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_multiformats_go-varint:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/munnerz/goautoneg",
+      "version": "0.0.0-20191010083416-a7dc8b61c822",
+      "purl": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+      "cpe": "cpe:2.3:a:golang:github.com_munnerz_goautoneg:0.0.0-20191010083416-a7dc8b61c822:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pbnjay/memory@v0.0.0-20210728143218-7b4eea64cf58",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pbnjay/memory",
+      "version": "0.0.0-20210728143218-7b4eea64cf58",
+      "purl": "pkg:golang/github.com/pbnjay/memory@v0.0.0-20210728143218-7b4eea64cf58",
+      "cpe": "cpe:2.3:a:golang:github.com_pbnjay_memory:0.0.0-20210728143218-7b4eea64cf58:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/datachannel@v1.5.10",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/datachannel",
+      "version": "1.5.10",
+      "purl": "pkg:golang/github.com/pion/datachannel@v1.5.10",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_datachannel:1.5.10:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/dtls/v3@v3.1.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/dtls/v3",
+      "version": "3.1.2",
+      "purl": "pkg:golang/github.com/pion/dtls/v3@v3.1.2",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_dtls_v3:3.1.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/ice/v4@v4.0.10",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/ice/v4",
+      "version": "4.0.10",
+      "purl": "pkg:golang/github.com/pion/ice/v4@v4.0.10",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_ice_v4:4.0.10:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/interceptor@v0.1.40",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/interceptor",
+      "version": "0.1.40",
+      "purl": "pkg:golang/github.com/pion/interceptor@v0.1.40",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_interceptor:0.1.40:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/logging@v0.2.4",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/logging",
+      "version": "0.2.4",
+      "purl": "pkg:golang/github.com/pion/logging@v0.2.4",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_logging:0.2.4:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/mdns/v2@v2.0.7",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/mdns/v2",
+      "version": "2.0.7",
+      "purl": "pkg:golang/github.com/pion/mdns/v2@v2.0.7",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_mdns_v2:2.0.7:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/randutil@v0.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/randutil",
+      "version": "0.1.0",
+      "purl": "pkg:golang/github.com/pion/randutil@v0.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_randutil:0.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/rtcp@v1.2.16",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/rtcp",
+      "version": "1.2.16",
+      "purl": "pkg:golang/github.com/pion/rtcp@v1.2.16",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_rtcp:1.2.16:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/rtp@v1.8.19",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/rtp",
+      "version": "1.8.19",
+      "purl": "pkg:golang/github.com/pion/rtp@v1.8.19",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_rtp:1.8.19:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/sctp@v1.8.39",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/sctp",
+      "version": "1.8.39",
+      "purl": "pkg:golang/github.com/pion/sctp@v1.8.39",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_sctp:1.8.39:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/sdp/v3@v3.0.18",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/sdp/v3",
+      "version": "3.0.18",
+      "purl": "pkg:golang/github.com/pion/sdp/v3@v3.0.18",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_sdp_v3:3.0.18:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/srtp/v3@v3.0.6",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/srtp/v3",
+      "version": "3.0.6",
+      "purl": "pkg:golang/github.com/pion/srtp/v3@v3.0.6",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_srtp_v3:3.0.6:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/stun/v3@v3.1.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/stun/v3",
+      "version": "3.1.1",
+      "purl": "pkg:golang/github.com/pion/stun/v3@v3.1.1",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_stun_v3:3.1.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/transport/v3@v3.0.7",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/transport/v3",
+      "version": "3.0.7",
+      "purl": "pkg:golang/github.com/pion/transport/v3@v3.0.7",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_transport_v3:3.0.7:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/transport/v4@v4.0.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/transport/v4",
+      "version": "4.0.1",
+      "purl": "pkg:golang/github.com/pion/transport/v4@v4.0.1",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_transport_v4:4.0.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/turn/v4@v4.0.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/turn/v4",
+      "version": "4.0.2",
+      "purl": "pkg:golang/github.com/pion/turn/v4@v4.0.2",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_turn_v4:4.0.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/pion/webrtc/v4@v4.1.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/pion/webrtc/v4",
+      "version": "4.1.2",
+      "purl": "pkg:golang/github.com/pion/webrtc/v4@v4.1.2",
+      "cpe": "cpe:2.3:a:golang:github.com_pion_webrtc_v4:4.1.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/polydawn/refmt@v0.89.1-0.20231129105047-37766d95467a",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/polydawn/refmt",
+      "version": "0.89.1-0.20231129105047-37766d95467a",
+      "purl": "pkg:golang/github.com/polydawn/refmt@v0.89.1-0.20231129105047-37766d95467a",
+      "cpe": "cpe:2.3:a:golang:github.com_polydawn_refmt:0.89.1-0.20231129105047-37766d95467a:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/prometheus/client_golang@v1.23.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/prometheus/client_golang",
+      "version": "1.23.2",
+      "purl": "pkg:golang/github.com/prometheus/client_golang@v1.23.2",
+      "cpe": "cpe:2.3:a:golang:github.com_prometheus_client_golang:1.23.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/prometheus/client_model@v0.6.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/prometheus/client_model",
+      "version": "0.6.2",
+      "purl": "pkg:golang/github.com/prometheus/client_model@v0.6.2",
+      "cpe": "cpe:2.3:a:golang:github.com_prometheus_client_model:0.6.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/prometheus/common@v0.67.5",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/prometheus/common",
+      "version": "0.67.5",
+      "purl": "pkg:golang/github.com/prometheus/common@v0.67.5",
+      "cpe": "cpe:2.3:a:golang:github.com_prometheus_common:0.67.5:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/prometheus/procfs@v0.20.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/prometheus/procfs",
+      "version": "0.20.1",
+      "purl": "pkg:golang/github.com/prometheus/procfs@v0.20.1",
+      "cpe": "cpe:2.3:a:golang:github.com_prometheus_procfs:0.20.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/quic-go/qpack@v0.6.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/quic-go/qpack",
+      "version": "0.6.0",
+      "purl": "pkg:golang/github.com/quic-go/qpack@v0.6.0",
+      "cpe": "cpe:2.3:a:golang:github.com_quic-go_qpack:0.6.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/quic-go/quic-go@v0.59.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/quic-go/quic-go",
+      "version": "0.59.1",
+      "purl": "pkg:golang/github.com/quic-go/quic-go@v0.59.1",
+      "cpe": "cpe:2.3:a:golang:github.com_quic-go_quic-go:0.59.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/quic-go/webtransport-go@v0.10.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/quic-go/webtransport-go",
+      "version": "0.10.0",
+      "purl": "pkg:golang/github.com/quic-go/webtransport-go@v0.10.0",
+      "cpe": "cpe:2.3:a:golang:github.com_quic-go_webtransport-go:0.10.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/spaolacci/murmur3@v1.1.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/spaolacci/murmur3",
+      "version": "1.1.0",
+      "purl": "pkg:golang/github.com/spaolacci/murmur3@v1.1.0",
+      "cpe": "cpe:2.3:a:golang:github.com_spaolacci_murmur3:1.1.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/whyrusleeping/go-keyspace@v0.0.0-20160322163242-5b898ac5add1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/whyrusleeping/go-keyspace",
+      "version": "0.0.0-20160322163242-5b898ac5add1",
+      "purl": "pkg:golang/github.com/whyrusleeping/go-keyspace@v0.0.0-20160322163242-5b898ac5add1",
+      "cpe": "cpe:2.3:a:golang:github.com_whyrusleeping_go-keyspace:0.0.0-20160322163242-5b898ac5add1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/wlynxg/anet@v0.0.5",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/wlynxg/anet",
+      "version": "0.0.5",
+      "purl": "pkg:golang/github.com/wlynxg/anet@v0.0.5",
+      "cpe": "cpe:2.3:a:golang:github.com_wlynxg_anet:0.0.5:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/github.com/zalando/go-keyring@v0.2.8",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "github.com/zalando/go-keyring",
+      "version": "0.2.8",
+      "purl": "pkg:golang/github.com/zalando/go-keyring@v0.2.8",
+      "cpe": "cpe:2.3:a:golang:github.com_zalando_go-keyring:0.2.8:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.opentelemetry.io/auto/sdk@v1.2.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.opentelemetry.io/auto/sdk",
+      "version": "1.2.1",
+      "purl": "pkg:golang/go.opentelemetry.io/auto/sdk@v1.2.1",
+      "cpe": "cpe:2.3:a:golang:go.opentelemetry.io_auto_sdk:1.2.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.opentelemetry.io/otel@v1.42.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.opentelemetry.io/otel",
+      "version": "1.42.0",
+      "purl": "pkg:golang/go.opentelemetry.io/otel@v1.42.0",
+      "cpe": "cpe:2.3:a:golang:go.opentelemetry.io_otel:1.42.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.opentelemetry.io/otel/metric@v1.42.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.opentelemetry.io/otel/metric",
+      "version": "1.42.0",
+      "purl": "pkg:golang/go.opentelemetry.io/otel/metric@v1.42.0",
+      "cpe": "cpe:2.3:a:golang:go.opentelemetry.io_otel_metric:1.42.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.opentelemetry.io/otel/trace@v1.42.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.opentelemetry.io/otel/trace",
+      "version": "1.42.0",
+      "purl": "pkg:golang/go.opentelemetry.io/otel/trace@v1.42.0",
+      "cpe": "cpe:2.3:a:golang:go.opentelemetry.io_otel_trace:1.42.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.uber.org/dig@v1.19.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.uber.org/dig",
+      "version": "1.19.0",
+      "purl": "pkg:golang/go.uber.org/dig@v1.19.0",
+      "cpe": "cpe:2.3:a:golang:go.uber.org_dig:1.19.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.uber.org/fx@v1.24.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.uber.org/fx",
+      "version": "1.24.0",
+      "purl": "pkg:golang/go.uber.org/fx@v1.24.0",
+      "cpe": "cpe:2.3:a:golang:go.uber.org_fx:1.24.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.uber.org/mock@v0.5.2",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.uber.org/mock",
+      "version": "0.5.2",
+      "purl": "pkg:golang/go.uber.org/mock@v0.5.2",
+      "cpe": "cpe:2.3:a:golang:go.uber.org_mock:0.5.2:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.uber.org/multierr",
+      "version": "1.11.0",
+      "purl": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "cpe": "cpe:2.3:a:golang:go.uber.org_multierr:1.11.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.uber.org/zap@v1.28.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.uber.org/zap",
+      "version": "1.28.0",
+      "purl": "pkg:golang/go.uber.org/zap@v1.28.0",
+      "cpe": "cpe:2.3:a:golang:go.uber.org_zap:1.28.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/go.yaml.in/yaml/v2@v2.4.4",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "go.yaml.in/yaml/v2",
+      "version": "2.4.4",
+      "purl": "pkg:golang/go.yaml.in/yaml/v2@v2.4.4",
+      "cpe": "cpe:2.3:a:golang:go.yaml.in_yaml_v2:2.4.4:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/crypto@v0.50.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/crypto",
+      "version": "0.50.0",
+      "purl": "pkg:golang/golang.org/x/crypto@v0.50.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_crypto:0.50.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/exp@v0.0.0-20260410095643-746e56fc9e2f",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/exp",
+      "version": "0.0.0-20260410095643-746e56fc9e2f",
+      "purl": "pkg:golang/golang.org/x/exp@v0.0.0-20260410095643-746e56fc9e2f",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_exp:0.0.0-20260410095643-746e56fc9e2f:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/mod@v0.35.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/mod",
+      "version": "0.35.0",
+      "purl": "pkg:golang/golang.org/x/mod@v0.35.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_mod:0.35.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/net@v0.53.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/net",
+      "version": "0.53.0",
+      "purl": "pkg:golang/golang.org/x/net@v0.53.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_net:0.53.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/sync@v0.20.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/sync",
+      "version": "0.20.0",
+      "purl": "pkg:golang/golang.org/x/sync@v0.20.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_sync:0.20.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/sys@v0.43.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/sys",
+      "version": "0.43.0",
+      "purl": "pkg:golang/golang.org/x/sys@v0.43.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_sys:0.43.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/telemetry@v0.0.0-20260409153401-be6f6cb8b1fa",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/telemetry",
+      "version": "0.0.0-20260409153401-be6f6cb8b1fa",
+      "purl": "pkg:golang/golang.org/x/telemetry@v0.0.0-20260409153401-be6f6cb8b1fa",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_telemetry:0.0.0-20260409153401-be6f6cb8b1fa:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/text@v0.36.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/text",
+      "version": "0.36.0",
+      "purl": "pkg:golang/golang.org/x/text@v0.36.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_text:0.36.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/time@v0.12.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/time",
+      "version": "0.12.0",
+      "purl": "pkg:golang/golang.org/x/time@v0.12.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_time:0.12.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/golang.org/x/tools@v0.44.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "golang.org/x/tools",
+      "version": "0.44.0",
+      "purl": "pkg:golang/golang.org/x/tools@v0.44.0",
+      "cpe": "cpe:2.3:a:golang:golang.org_x_tools:0.44.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/gonum.org/v1/gonum@v0.17.0",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "gonum.org/v1/gonum",
+      "version": "0.17.0",
+      "purl": "pkg:golang/gonum.org/v1/gonum@v0.17.0",
+      "cpe": "cpe:2.3:a:golang:gonum.org_v1_gonum:0.17.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/google.golang.org/protobuf@v1.36.11",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "google.golang.org/protobuf",
+      "version": "1.36.11",
+      "purl": "pkg:golang/google.golang.org/protobuf@v1.36.11",
+      "cpe": "cpe:2.3:a:golang:google.golang.org_protobuf:1.36.11:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:golang/lukechampine.com/blake3@v1.4.1",
+      "supplier": {
+        "name": "Go Module Mirror / Upstream Author"
+      },
+      "author": "CyberNest Holdings LLC - William Ray Moore (President & Chief Architect)",
+      "name": "lukechampine.com/blake3",
+      "version": "1.4.1",
+      "purl": "pkg:golang/lukechampine.com/blake3@v1.4.1",
+      "cpe": "cpe:2.3:a:golang:lukechampine.com_blake3:1.4.1:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fd8a452491b8ed85ab97eca4ed3537911414ab656046b7864ab499c4f933230"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "cybernest:source_file",
+          "value": "backend/go.mod"
+        },
+        {
+          "name": "cybernest:ecosystem",
+          "value": "golang"
+        },
+        {
+          "name": "cybernest:fips_140_3",
+          "value": "validated"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:generic/cybernest/NestComm@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/nestcomm-daemon@0.1.0",
+        "pkg:cargo/ctrlc@3.5.2",
+        "pkg:golang/nestcomm@1.0.0",
+        "pkg:golang/filippo.io/bigmod@v0.1.1-0.20260103110540-f8a47775ebe5",
+        "pkg:golang/filippo.io/keygen@v0.0.0-20260114151900-8e2790ea4c5b",
+        "pkg:golang/github.com/benbjohnson/clock@v1.3.5",
+        "pkg:golang/github.com/beorn7/perks@v1.0.1",
+        "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+        "pkg:golang/github.com/danieljoos/wincred@v1.2.3",
+        "pkg:golang/github.com/davidlazar/go-crypto@v0.0.0-20200604182044-b73af7476f6c",
+        "pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.1",
+        "pkg:golang/github.com/dunglas/httpsfv@v1.1.0",
+        "pkg:golang/github.com/filecoin-project/go-clock@v0.1.0",
+        "pkg:golang/github.com/flynn/noise@v1.1.0",
+        "pkg:golang/github.com/go-logr/logr@v1.4.3",
+        "pkg:golang/github.com/go-logr/stdr@v1.2.2",
+        "pkg:golang/github.com/godbus/dbus/v5@v5.2.2",
+        "pkg:golang/github.com/google/gopacket@v1.1.19",
+        "pkg:golang/github.com/google/uuid@v1.6.0",
+        "pkg:golang/github.com/gorilla/websocket@v1.5.3",
+        "pkg:golang/github.com/hashicorp/golang-lru@v1.0.2",
+        "pkg:golang/github.com/huin/goupnp@v1.3.0",
+        "pkg:golang/github.com/ipfs/boxo@v0.39.0",
+        "pkg:golang/github.com/ipfs/go-cid@v0.6.1",
+        "pkg:golang/github.com/ipfs/go-datastore@v0.9.1",
+        "pkg:golang/github.com/ipfs/go-log/v2@v2.9.2",
+        "pkg:golang/github.com/ipld/go-ipld-prime@v0.23.0",
+        "pkg:golang/github.com/jackpal/go-nat-pmp@v1.0.2",
+        "pkg:golang/github.com/jbenet/go-temp-err-catcher@v0.1.0",
+        "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0",
+        "pkg:golang/github.com/koron/go-ssdp@v0.0.6",
+        "pkg:golang/github.com/libp2p/go-buffer-pool@v0.1.0",
+        "pkg:golang/github.com/libp2p/go-cidranger@v1.1.0",
+        "pkg:golang/github.com/libp2p/go-flow-metrics@v0.3.0",
+        "pkg:golang/github.com/libp2p/go-libp2p@v0.48.0",
+        "pkg:golang/github.com/libp2p/go-libp2p-asn-util@v0.4.1",
+        "pkg:golang/github.com/libp2p/go-libp2p-kad-dht@v0.41.0",
+        "pkg:golang/github.com/libp2p/go-libp2p-kbucket@v0.8.0",
+        "pkg:golang/github.com/libp2p/go-libp2p-record@v0.3.1",
+        "pkg:golang/github.com/libp2p/go-libp2p-routing-helpers@v0.7.5",
+        "pkg:golang/github.com/libp2p/go-msgio@v0.3.0",
+        "pkg:golang/github.com/libp2p/go-netroute@v0.4.0",
+        "pkg:golang/github.com/libp2p/go-reuseport@v0.4.0",
+        "pkg:golang/github.com/libp2p/go-yamux/v5@v5.0.1",
+        "pkg:golang/github.com/marten-seemann/tcp@v0.0.0-20210406111302-dfbc87cc63fd",
+        "pkg:golang/github.com/mattn/go-isatty@v0.0.22",
+        "pkg:golang/github.com/mikioh/tcpinfo@v0.0.0-20190314235526-30a79bb1804b",
+        "pkg:golang/github.com/mikioh/tcpopt@v0.0.0-20190314235656-172688c1accc",
+        "pkg:golang/github.com/minio/sha256-simd@v1.0.1",
+        "pkg:golang/github.com/mr-tron/base58@v1.3.0",
+        "pkg:golang/github.com/multiformats/go-base32@v0.1.0",
+        "pkg:golang/github.com/multiformats/go-base36@v0.2.0",
+        "pkg:golang/github.com/multiformats/go-multiaddr@v0.16.1",
+        "pkg:golang/github.com/multiformats/go-multiaddr-dns@v0.5.0",
+        "pkg:golang/github.com/multiformats/go-multiaddr-fmt@v0.1.0",
+        "pkg:golang/github.com/multiformats/go-multibase@v0.3.0",
+        "pkg:golang/github.com/multiformats/go-multicodec@v0.10.0",
+        "pkg:golang/github.com/multiformats/go-multihash@v0.2.3",
+        "pkg:golang/github.com/multiformats/go-multistream@v0.6.1",
+        "pkg:golang/github.com/multiformats/go-varint@v0.1.0",
+        "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+        "pkg:golang/github.com/pbnjay/memory@v0.0.0-20210728143218-7b4eea64cf58",
+        "pkg:golang/github.com/pion/datachannel@v1.5.10",
+        "pkg:golang/github.com/pion/dtls/v3@v3.1.2",
+        "pkg:golang/github.com/pion/ice/v4@v4.0.10",
+        "pkg:golang/github.com/pion/interceptor@v0.1.40",
+        "pkg:golang/github.com/pion/logging@v0.2.4",
+        "pkg:golang/github.com/pion/mdns/v2@v2.0.7",
+        "pkg:golang/github.com/pion/randutil@v0.1.0",
+        "pkg:golang/github.com/pion/rtcp@v1.2.16",
+        "pkg:golang/github.com/pion/rtp@v1.8.19",
+        "pkg:golang/github.com/pion/sctp@v1.8.39",
+        "pkg:golang/github.com/pion/sdp/v3@v3.0.18",
+        "pkg:golang/github.com/pion/srtp/v3@v3.0.6",
+        "pkg:golang/github.com/pion/stun/v3@v3.1.1",
+        "pkg:golang/github.com/pion/transport/v3@v3.0.7",
+        "pkg:golang/github.com/pion/transport/v4@v4.0.1",
+        "pkg:golang/github.com/pion/turn/v4@v4.0.2",
+        "pkg:golang/github.com/pion/webrtc/v4@v4.1.2",
+        "pkg:golang/github.com/polydawn/refmt@v0.89.1-0.20231129105047-37766d95467a",
+        "pkg:golang/github.com/prometheus/client_golang@v1.23.2",
+        "pkg:golang/github.com/prometheus/client_model@v0.6.2",
+        "pkg:golang/github.com/prometheus/common@v0.67.5",
+        "pkg:golang/github.com/prometheus/procfs@v0.20.1",
+        "pkg:golang/github.com/quic-go/qpack@v0.6.0",
+        "pkg:golang/github.com/quic-go/quic-go@v0.59.1",
+        "pkg:golang/github.com/quic-go/webtransport-go@v0.10.0",
+        "pkg:golang/github.com/spaolacci/murmur3@v1.1.0",
+        "pkg:golang/github.com/whyrusleeping/go-keyspace@v0.0.0-20160322163242-5b898ac5add1",
+        "pkg:golang/github.com/wlynxg/anet@v0.0.5",
+        "pkg:golang/github.com/zalando/go-keyring@v0.2.8",
+        "pkg:golang/go.opentelemetry.io/auto/sdk@v1.2.1",
+        "pkg:golang/go.opentelemetry.io/otel@v1.42.0",
+        "pkg:golang/go.opentelemetry.io/otel/metric@v1.42.0",
+        "pkg:golang/go.opentelemetry.io/otel/trace@v1.42.0",
+        "pkg:golang/go.uber.org/dig@v1.19.0",
+        "pkg:golang/go.uber.org/fx@v1.24.0",
+        "pkg:golang/go.uber.org/mock@v0.5.2",
+        "pkg:golang/go.uber.org/multierr@v1.11.0",
+        "pkg:golang/go.uber.org/zap@v1.28.0",
+        "pkg:golang/go.yaml.in/yaml/v2@v2.4.4",
+        "pkg:golang/golang.org/x/crypto@v0.50.0",
+        "pkg:golang/golang.org/x/exp@v0.0.0-20260410095643-746e56fc9e2f",
+        "pkg:golang/golang.org/x/mod@v0.35.0",
+        "pkg:golang/golang.org/x/net@v0.53.0",
+        "pkg:golang/golang.org/x/sync@v0.20.0",
+        "pkg:golang/golang.org/x/sys@v0.43.0",
+        "pkg:golang/golang.org/x/telemetry@v0.0.0-20260409153401-be6f6cb8b1fa",
+        "pkg:golang/golang.org/x/text@v0.36.0",
+        "pkg:golang/golang.org/x/time@v0.12.0",
+        "pkg:golang/golang.org/x/tools@v0.44.0",
+        "pkg:golang/gonum.org/v1/gonum@v0.17.0",
+        "pkg:golang/google.golang.org/protobuf@v1.36.11",
+        "pkg:golang/lukechampine.com/blake3@v1.4.1"
+      ]
+    }
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "key_id": "CN-ED25519-99AC51E14879E456",
+    "public_key": "99ac51e14879e456c9747f49ff458f77e3fb3d60ec822762e6ac5ef5438f6315",
+    "signature": "5b787632b95d559206fb3f5d7f6e99e4e3fcaea1cb4ace1a19d8aa044559054a3b6d7d5f36a6b18ef3a2963555464131a0c8b81d29fe2ca72534979ae048100b"
+  }
+}

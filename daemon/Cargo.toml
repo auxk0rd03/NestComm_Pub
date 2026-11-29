@@ -1,0 +1,15 @@
+[package]
+name = "nestcomm-daemon"
+version = "0.1.0"
+edition = "2021"
+authors = ["Auxk0rd"]
+
+[dependencies]
+ctrlc = "3.5.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
